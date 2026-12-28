@@ -1,118 +1,140 @@
-SOFTDRINK 2K28: START HERE
+SOFTDRINK 2K28 v0.10: START HERE
 
 Prepared by Claude on Noah's behalf.
 
 SOFTDRINK 2K28 turns your own copy of ESPN NFL 2K5 (USA, original Xbox) into a 2026 season disc. This page is for people who have
-never modded a game. You do not need a terminal.
+never modded a game. On Windows and macOS you need no terminal. On Linux and the Steam Deck you type two commands.
 
-This is an unofficial fan project. It is not affiliated with or endorsed by the NFL, the NFLPA, ESPN, 2K or any team. The patch
-contains no game data. You bring your own disc.
+This is an unofficial fan project. It is not affiliated with or endorsed by the NFL, the NFLPA, ESPN, 2K or any team. The download
+is not a game you can play by itself. You bring your own disc.
+
+WHICH EDITION?
+Full (128 MB, recommended) is the complete game. It is for xemu with System Memory at 128 MiB. It also starts in xbased with
+Console memory set to 128 MB (debug kit).
+LITE (64 MB) is for machines with the original 64 MB of memory: xbased at 64 MB, an original Xbox or an Android emulator. We have
+not tested it on a real Xbox or on Android. It has this season's teams in the original roster size and leaves out what needs more
+memory, among it the new menus, MyCareer, the new 3D faces and the 2-Minute Drill. LITE replaces the 64 MB pack of v0.9.
+A franchise saved on the Full edition shows as Damaged in LITE. Don't delete it. It still loads on the Full edition.
 
 WHAT YOU NEED
 1. Your own ESPN NFL 2K5 (USA, Xbox) disc image, dumped from a disc you own, untouched, as one image file (.iso or .xiso).
-   A raw (redump) dump or a rebuilt (repacked) image is fine. A disc someone already modded is refused. Start again from a clean
-   dump if the Studio says so.
-   Install SOFTDRINK 2K28 needs an image file. If your dump is an extracted ("HDD ready") game folder, turn it into an xiso
-   first (for example with extract-xiso). Pick the image file itself, not a shortcut or symbolic link to it.
-2. 2K5 Mod Studio (free), beta-80 or later. Download it from the Studio releases, using the newest one at the top of the list (it
-   may be marked Pre-release):
-   https://github.com/cruuz/2k-football-mod-tools/releases
-   Windows: run the installer. macOS: extract it and double-click 2K5-Mod-Studio.command (first time, right-click and choose Open).
-   Linux and Steam Deck (Desktop Mode): extract it, run ./2K5-Mod-Studio.sh --setup once, then ./2K5-Mod-Studio.sh.
-3. The SOFTDRINK patch: the file ending in .2k5patch on this page's Releases tab
-   (https://github.com/cruuz/softdrink-2k28/releases). Keep it exactly as downloaded. Do not unzip it. The .sha256 file only
-   checks the download.
+   A raw (redump) dump or a rebuilt (repacked) image is fine. A disc someone already modded is refused. If the Studio says so,
+   start again from a clean dump. If your dump is an extracted ("HDD ready") game folder, turn it into an xiso first (for example
+   with extract-xiso). Pick the image file itself, not a shortcut or symbolic link to it.
+2. 2K5 Mod Studio beta 81 (free). Open Assets on this page and download the file for your computer:
+   https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81
+   Windows: run 2K5-Mod-Studio-1.0.0rc116-Setup.exe. It brings everything it needs.
+   macOS: install Python 3.11, 3.12 or 3.13 from python.org first. Then extract the archive and double-click
+   2K5-Mod-Studio.command (the first time, right-click it and choose Open).
+   Linux and Steam Deck (Desktop Mode): Python 3.11, 3.12 or 3.13 must be installed. Extract the archive, open a terminal in the
+   folder, run ./2K5-Mod-Studio.sh --setup once, then ./2K5-Mod-Studio.sh each time.
+   The first start on macOS and Linux needs the internet.
+3. The game patch. The Studio downloads it for you: about 2 GB for Full, about 1.5 GB for LITE. If you would rather download it
+   yourself, it is here: https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10
 4. xemu, the Xbox emulator, from https://xemu.app. It needs its own BIOS files, which this project does not supply:
    https://xemu.app/docs/required-files/
-5. At least 8 GB of free disk space on the drive where the new image goes, plus room for the downloaded patch (the v0.9 patch is
-   about 1.24 GB). The finished disc is about 6 GB.
+5. At least 10 GB of free space on the drive where the new disc goes, plus 2 GB for the download. The finished disc is about
+   7.3 GB for Full and 6.1 GB for LITE.
 
 INSTALL
 1. Open 2K5 Mod Studio.
-2. Sidebar: Build & Share, then the Share tab, then Install SOFTDRINK 2K28.
-3. Choose your untouched NFL 2K5 image, then the .2k5patch file itself.
-4. Choose where to save the new image, for example "SOFTDRINK 2K28.xiso.iso".
-5. Wait for "Disc ready". Your original image is never changed.
+2. On Home press "Install SOFTDRINK 2K28" and choose your untouched NFL 2K5 disc image.
+3. Leave Full selected or choose LITE. The page shows where the new disc goes. "Change..." picks another place.
+4. Press "Download and install". If the connection breaks, press the button again and it goes on where it stopped.
+5. Wait for "Your disc is ready". Your original image is never changed.
+Did you download the .2k5patch file yourself? Press "I already have the SOFTDRINK download" and choose it as it is. Do not unzip it.
 For every new SOFTDRINK version, start again from your original untouched image, not from the last SOFTDRINK disc.
 
 PLAY IT IN XEMU
-1. In xemu settings set System Memory to 128 MiB and choose the Complex 4627 BIOS image as the Flash ROM (BIOS), then close
-   xemu completely and open it again (it reads the memory setting only when it starts). This is required for SOFTDRINK 2K28 v0.9: the disc uses the bigger roster built for the 128 MiB layout, and its startup
-   patch needs the 4627 BIOS. Do not run this disc at 64 MiB.
-2. In xemu choose Machine, Load Disc, and pick the new image. (Or click "Play latest disc in xemu" in the Studio.)
+1. Open Machine, Settings, System. For Full set System Memory to 128 MiB and choose the Complex 4627 BIOS image as the Flash ROM
+   (BIOS). For LITE use 64 MiB. Then close xemu completely and open it again. It reads the memory setting only when it starts.
+2. Choose Machine, Load Disc, and pick the new image.
 3. If the picture is grainy, try View, Int. Resolution Scale, 2x.
-4. If the game sits on the Xbox logo, restart xemu.
+4. If the screen stays black after a reset, close xemu and start it again. The original game does this too.
 
-EXPERIMENTAL 64 MB PACK
-The release page also has SOFTDRINK-2K28-v0.9-64MB.2k5patch, an experimental build for xemu at 64 MiB System Memory.
-It turns off 65 settings to fit (among them the 128 MB memory code, the modern injured reserve, MyCareer and the
-History screen), and its rosters are fitted to the original game's roster size. It was tested only in the emulator at
-64 MiB (two stadiums and a 10 minute demo, with no fault), not on a console or in hakuX. Install it the same way, keep
-System Memory at 64 MiB for it, and use the 128 MB pack for the full game.
+START A NEW FRANCHISE
+The new players are already on the disc: rosters, depth charts and injuries of December 26, 2026 in Full, rosters of December 24,
+2026 in LITE. Start a new franchise. Rosters, injuries, faces, hair, gear and league history are set up when a franchise begins. Only
+if you loaded a saved roster in the game, choose Features, Roster Manager, Reset Roster first.
+If you see 2004 rosters, check that xemu loaded the new image and that you started a new franchise.
+The Crib keeps only its Trophy Room.
 
-ROSTER AND FRANCHISE
-In the game, load the disc roster first, then start a fresh franchise. A game or save made earlier keeps its own old players.
-The Crib is now the Trophy Room only: bought items no longer open anything, and furniture already placed stays as decoration. In
-Franchise, the Front Office Player Progress row shows your club's rating changes this season; an older save starts a fresh
-history the first time it loads.
-If it looks unchanged or shows 2004 rosters, check: you loaded the new image; you installed from the untouched image plus the
-.2k5patch; you started a fresh franchise after loading the disc roster; xemu memory is 128 MiB with the 4627 BIOS.
+YOUR OLD SETTINGS
+If you have played an older version, the game loads your saved settings and they win over the new defaults (7 minute quarters, Custom
+difficulty, new sliders). To get the new defaults: Options, Load/Save, Delete, choose the save with the type Settings, Yes, OK, then
+restart the game. Your profile, franchises and team saves stay. Other things saved in that file, such as volumes, go back to normal.
 
-UPGRADING AN EXISTING FRANCHISE
-Copy your save somewhere safe first. In the Studio open Rosters, choose "Open Xbox save...", pick the save (an Action Replay zip,
-an extracted folder, or a SAVEGAME.DAT with its EXTRA file). On the Franchise page choose "Upgrade franchise save to the current
-build", click "Choose disc..." and pick your SOFTDRINK disc, click "Preview upgrade" and read it, then "Write signed copy".
-A franchise saved on an older build keeps its old coaches, years pro, hair styles (if it was started before the disc had them),
-award history and free agent pool. The preview lists coach bodies and pictures, corrected years pro, playbook fields, restored
-team history, hair styles taken from the disc (styles you set yourself are kept), award history (Pro Bowls and honors), and the
-new free agents, which also moves the save to the bigger SOFTDRINK roster. Your season progress, contracts and stats are kept.
-The original save is untouched.
-Upgrade also adds the 865 extra draft-class records to a franchise the game already saved, seeds the Super Bowl history,
-and no longer breaks a MyCareer save.
-The upgrade does not change player ratings, colleges, announcer names, name suffixes or equipment. A franchise keeps its own
-roster copy, so those need a new franchise. Old saves still load without the upgrade; they just keep the old free agent pool.
-Saves made with the 16 reserves option (724,140 bytes) cannot be loaded on the bigger-roster disc, and the upgrade cannot move
-them.
+KEEPING AN OLD FRANCHISE
+We recommend a new franchise. One from an older version will not have everything and may not work correctly. If you still want to
+load one:
+1. Copy the save somewhere safe first.
+2. On the Full edition, load it and turn Auto Save off in Coach's Desk, Options, Franchise Options before you play or simulate. LITE
+   has no Auto Save.
+3. Leave about 25 free blocks on the drive or memory unit you save to. An older franchise takes more room when the Full edition
+   saves it.
+The Studio can bring parts of an old SOFTDRINK franchise up to date. Open Rosters in the sidebar (press Customize first if you only
+see Home), choose "Open Xbox save...", pick the save, then
+"Upgrade franchise save to the current build", "Choose disc...", "Preview upgrade" and "Write signed copy". It writes a new save
+beside the old one. The result is for the Full edition. It does not change player ratings, colleges, announcer names, name suffixes
+or equipment. Saves made with the 16 reserves option (724,140 bytes) do not load on the bigger roster disc, and the upgrade cannot
+move them.
 
-ADDING YOUR OWN ROSTER
-In the Studio: Rosters, "Use the open disc", edit players, then "Export roster edits (.json)...". In Build & Share tick "Include
-exported Rosters edits" and choose that file. To keep SOFTDRINK's art and settings, start from "Customize SOFTDRINK 2K28" on
-the Share tab. Tick "Save disc copy as", click "Make my disc", and wait for "Disc ready". Then load that disc in xemu, load the
-disc roster in the game and start a fresh franchise. Roster edits change a new disc, not a save you already have.
+UPDATING A V0.9 DISC
+The Build tab can update a copy of a released v0.9 disc. That works in xemu only and brings only a part of v0.10. The old rosters,
+art, menus and the older 16:9 picture stay. For everything new, install v0.10 from your original disc.
+
+MAKE YOUR OWN VERSION
+1. Choose your untouched original disc image in the Studio.
+2. Press Customize on Home. Under Starting point press "SOFTDRINK 2K28 (recommended)". Every option starts as in the release. The
+   first press downloads about 410 MB, unless you already have the file, and unpacks about 12,000 small files; that can take a few
+   minutes, depending on your PC.
+3. Change what you like. Leave "Include exported Rosters edits" as it is: it holds the 2026 rosters. For your
+   own players see the next part.
+4. Give the disc its own file name and press "Make my disc". A full build needs about 35 GB of free space for a while. The
+   first full build can take several hours, longer on a hard disk or a small PC. A later build can be quicker, because the Studio
+   keeps finished parts. This doesn't concern "Install SOFTDRINK 2K28".
+5. Load the new disc and start a new franchise.
+
+CHANGE PLAYERS (YOUR OWN ROSTER)
+1. Make your SOFTDRINK 2K28 disc first (Home, "Install SOFTDRINK 2K28").
+2. Open Rosters in the sidebar (press Customize first if you only see Home), then press "Open disc roster..." and choose that
+   finished disc. You now see the 2026 rosters.
+3. Make your changes.
+4. Press "Save disc copy..." and choose a new file name. This needs room for a second disc (Full about 7.3 GB, LITE about 6.1 GB).
+5. Load the new disc and start a fresh franchise. Your changes are on the new disc, not in a save you already have.
+If you also want your own art or options, make your own version first, as described above. Leave "Include exported Rosters edits" as
+it is. Then do steps 2 to 5 on that finished disc.
+Don't use "Export roster edits (.json)..." to bring your changes into a new build. Your file would take the place of the 2026 rosters.
 
 EXTRA POINT DISTANCE
 There is no custom distance. In SOFTDRINK 2K28 extra points are snapped from the 15, and that is fixed. It comes from one on/off
 option, "Modern kick spots & kicking power", and the only other choice is the original game's spot, the 2. That option controls
 four things together: kickoffs from the 35 instead of the 30; touchbacks on kickoffs to the 35 instead of the 20 (punts and
 safety kicks keep the original 20); extra points from the 15 instead of the 2 (two-point tries stay at the 2); and a longer
-field goal range for strong kickers (about 65 to 69 yards for a 99 kicker). SOFTDRINK also turns on "Dynamic kickoff alignment"
-(kickoff coverage and return line-ups) and "Dynamic kickoff" (nobody moves until the ball comes down, a landing zone, CPU kicks
-and touchbacks to the 35), which are built for the 35-yard tee.
+field goal range for strong kickers (about 65 to 69 yards for a 99 kicker). The Full edition also turns on "Dynamic kickoff
+alignment" and "Dynamic kickoff", which are built for the 35-yard tee.
 To go back to the original extra point spot:
-  1. Build & Share, Share, "Customize SOFTDRINK 2K28".
+  1. On Home press Customize. Under Starting point press "SOFTDRINK 2K28 (recommended)".
   2. Untick "Dynamic kickoff: ready stance and close blocks" FIRST. While it is ticked, a build switches "Modern kick spots &
      kicking power" back on by itself.
   3. Untick "Dynamic kickoff alignment", and untick "Modern kick spots & kicking power".
   4. Optional: tick "More kicking power; keep 2004 kick spots" to keep the longer field goals with the original spots. It cannot
      be ticked together with Modern kick spots.
-  5. Make my disc. This puts the extra point back at the 2, and also puts kickoffs back to the 30 and kickoff touchbacks back
-     to the 20, with the original kickoff set-ups.
-A customized build is made from the pack's included sources. A rebuild from those sources has not been checked against the
-released disc byte for byte, so test it yourself.
+  5. Make my disc. This also puts kickoffs back to the 30 and kickoff touchbacks back to the 20.
 
 PLAY CLOCK
-SOFTDRINK 2K28 has the Studio's accelerated play clock on, with a 20 second minimum. It is in Gameplay, Game Fixes, and in
-Customize SOFTDRINK 2K28. Its runoff stops at 2:00 in the second quarter, fourth quarter and overtime.
+The Full edition has the accelerated clock on, with a 20 second minimum. LITE keeps it off. It is in Gameplay, Game Fixes. Its runoff
+stops at 2:00 in the second quarter, fourth quarter and overtime.
 
 IF SOMETHING GOES WRONG
-Build failed: in Build & Share click "Copy Build summary" and paste it with the first error line. The Studio also refuses some
-common first-run mistakes before it starts: Make my disc with nothing ticked (it points you to Install SOFTDRINK 2K28), an
-output folder inside OneDrive on Windows (use a plain folder such as C:\2K5), too little free space (keep at least the source
-size plus 512 MiB free; about 8 GB in practice), and a source that is neither an untouched retail dump nor a SOFTDRINK disc.
-Freeze or crash: say your mode, teams, stadium and play, your Studio version, this pack's version, your xemu version and memory
-setting, and where it stopped. A screenshot or short clip helps most.
-Freeze where the commentators repeat a line: run "Check my SOFTDRINK disc" in the Studio on your image first. A damaged
-or cut short copy looks exactly like a game freeze.
-Questions and bug reports: the project Discord, https://discord.gg/dpMJCnJZD, in the #2k5-bugs channel.
-Studio issues: https://github.com/cruuz/2k-football-mod-tools/issues
-Full guide: https://github.com/cruuz/2k-football-mod-tools/blob/beta-80/docs/START_HERE.md
+Game: in the Studio open Help, "Check my SOFTDRINK disc...", choose the disc you played and press "Copy report". A damaged or cut
+short copy can look exactly like a game freeze. Add your edition, emulator and graphics card, memory setting, the teams, the week
+and what you pressed last. Say whether it happens in a new franchise or only after loading a save, and attach that save with all its
+files.
+Build: press "Copy Build summary" on the Build tab and paste it with the first error line.
+Game bug reports: https://github.com/cruuz/softdrink-2k28/issues
+Studio bug reports: https://github.com/cruuz/2k-football-mod-tools/issues
+Discord for help and bug reports: https://discord.gg/FkNSKRAKch
+Everything new and all known issues: https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81
+Longer guide: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/START_HERE.md
+Questions and answers: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md

@@ -1,41 +1,73 @@
 # SOFTDRINK 2K28
 
-SOFTDRINK 2K28 turns your own copy of ESPN NFL 2K5 (USA, Xbox) into a 2026 season disc: teams, rosters, uniforms, faces and coaches, rebuilt modern stadiums, and the 2026 ESPN presentation. It is made with the free [2K5 Mod Studio](https://github.com/cruuz/2k-football-mod-tools).
+SOFTDRINK 2K28 turns your own copy of ESPN NFL 2K5 (USA, original Xbox) into a 2026 season disc: teams, rosters, uniforms, faces and coaches, modern stadiums and today's TV look. It is a free, unofficial fan mod. You install it with the free [2K5 Mod Studio](https://github.com/cruuz/2k-football-mod-tools).
+
+The current version is **v0.10**. It goes with **2K5 Mod Studio beta 81 (1.0 RC116)**.
+
+[Download the Studio](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) · [Full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) · [Game files of v0.10](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10) · [Start here, step by step](START_HERE.txt)
+
+## Full or LITE
+
+| Edition | File | Made for |
+| --- | --- | --- |
+| **Full (128 MB, recommended)** | `SOFTDRINK-2K28-v0.10.2k5patch` | xemu with **System Memory at 128 MiB** and the **Complex 4627** BIOS as Flash ROM. It also starts in xbased with Console memory set to 128 MB (debug kit). |
+| **LITE (64 MB)** | `SOFTDRINK-2K28-v0.10-LITE-64MB.2k5patch` | Machines with the original 64 MB of memory: xbased at 64 MB, an original Xbox or an Android emulator. We have not tested it on a real Xbox or on Android. |
+
+Full is the complete game, with the rosters, depth charts and injuries of December 26, 2026. LITE has this season's teams in the original roster size, with the rosters of December 24, 2026 and no injuries. It leaves out what needs more memory, among it the new menus, MyCareer, the new 3D faces and the 2-Minute Drill. [What LITE leaves out](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md#what-is-the-difference-between-full-and-lite)
+
+LITE replaces the 64 MB pack of v0.9.
 
 ## What you need
 
-- Your own unmodified ESPN NFL 2K5 USA disc image for the original Xbox, dumped from a disc you own, as one image file (`.iso` or `.xiso`). A raw (redump) dump or a rebuilt (repacked) image is fine; a disc someone already modded is refused. An extracted game folder is not an image file: turn it into an xiso first. Your source image stays unchanged.
-- [2K5 Mod Studio beta-80](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-80) or later for Windows, Linux or macOS.
-- `SOFTDRINK-2K28-v0.9.2k5patch` from this repository's [Releases](https://github.com/cruuz/softdrink-2k28/releases), with enough free space for the new disc. The Studio checks the required space before installing.
-- xemu with **System Memory set to 128 MiB** (Settings, System; close xemu completely and open it again after you change it) and the **Complex 4627** BIOS image as the Flash ROM. Both are required for v0.9: the 4,096-player roster uses the 128 MiB memory layout, and the startup patch needs the 4627 BIOS. If you start xemu from the Studio, it warns you when either is not set.
+- Your own unmodified ESPN NFL 2K5 USA disc image for the original Xbox, dumped from a disc you own, as one image file (`.iso` or `.xiso`). A raw (redump) dump or a rebuilt (repacked) image is fine. A disc someone already modded is refused. An extracted game folder is not an image file: turn it into an xiso first. Your image is never changed.
+- [2K5 Mod Studio beta 81](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) for Windows, Linux, Steam Deck or macOS. The Studio downloads the game patch for you.
+- At least 10 GB of free space for the disc and 2 GB for the download. The finished disc is about 7.3 GB for Full and 6.1 GB for LITE.
+- An emulator such as [xemu](https://xemu.app). It needs its own BIOS files, which this project does not supply. [xemu's required files](https://xemu.app/docs/required-files/)
 
-## Install in 5 steps
+## Install
 
-1. Download **2K5 Mod Studio beta-80** and **SOFTDRINK-2K28-v0.9.2k5patch** from their release pages. Keep the patch file as downloaded; do not extract it.
-2. Open Studio and go to **Build & Share > Share > Install SOFTDRINK 2K28**.
-3. Select your **unmodified ESPN NFL 2K5 USA Xbox image file**, then the **`.2k5patch` file itself**. Use the original image for each update, not your v0.8 disc.
-4. Choose a new output image and wait for **Disc ready**.
-5. In xemu, choose **Machine > Load Disc** and select the **new image**, or click **Play latest disc in xemu** in Studio. In the game, **load the disc roster and start a fresh franchise**. Existing franchises keep their saved roster.
+1. Install and open 2K5 Mod Studio.
+2. On **Home** press **Install SOFTDRINK 2K28** and choose your untouched disc image. Use the original image for every update, not an older SOFTDRINK disc.
+3. Leave **Full** selected or choose **LITE**, then press **Download and install**. If the connection breaks, press the button again and it goes on where it stopped.
+4. Wait for **Your disc is ready**.
+5. In xemu open **Machine, Settings, System**. For Full set System Memory to **128 MiB** and Flash ROM to **Complex 4627**. For LITE use **64 MiB**. Close xemu completely and open it again after a change. Then choose **Machine, Load Disc** and pick the new image.
+6. In the game, start a new franchise. The new players are already on the disc.
 
-Set xemu System Memory to **128 MiB** with the Complex 4627 BIOS; this is required for v0.9. See the [five-step install guide](https://github.com/cruuz/2k-football-mod-tools/blob/beta-80/docs/mod_editor/install_softdrink_2k28.md) and [recommended xemu settings](https://github.com/cruuz/2k-football-mod-tools/blob/beta-80/docs/mod_editor/recommended_xemu_settings.md).
+Did you download the `.2k5patch` file yourself? Press **I already have the SOFTDRINK download** on **Home** and choose it as it is. Do not unzip it.
 
-**Experimental 64 MB pack.** This release also has `SOFTDRINK-2K28-v0.9-64MB.2k5patch`, an experimental build for xemu at **64 MiB** System Memory. To fit, it turns off 65 settings (among them the 128 MB memory code, the modern injured reserve, MyCareer and the History screen), and its 2026 rosters are fitted to the original game's roster size. It was tested only in the emulator at 64 MiB (two stadiums and a 10 minute demo, with no fault), not on a console or in hakuX. Install it the same way and leave System Memory at 64 MiB. The 128 MB pack stays the main download.
+More help: [install guide](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/install_softdrink_2k28.md) and [recommended xemu settings](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/recommended_xemu_settings.md).
 
-To change options or art before building, use **Customize SOFTDRINK 2K28** on the same tab. It opens the included sources and recipe in the Build tab.
+## Before you play
 
-From a 2k-football-mod-tools source checkout, the equivalent command is:
+- Start a new franchise. A franchise from an older version will not have everything and may not work correctly. If you still want to load one, copy the save first and turn **Auto Save** off before you play or simulate.
+- If you have played an older version, your saved settings win over the new defaults. [START_HERE.txt](START_HERE.txt) says how to get the new ones.
+- A franchise saved on the Full edition shows as **Damaged** in LITE. Don't delete it. It still loads on the Full edition.
+- The Build tab can update a copy of a v0.9 disc, for xemu only and only in part. For everything new, install v0.10 from your original disc.
+
+## Make your own version
+
+Press **Customize** on **Home**, then **SOFTDRINK 2K28 (recommended)** under **Starting point**. Every option starts as in the release. Change what you like and press **Make my disc**. The Studio downloads the editable files for this (about 410 MB). A full build needs about 35 GB of free space for a while.
+
+The same from a source checkout of [2k-football-mod-tools](https://github.com/cruuz/2k-football-mod-tools), with your own file names:
 
 ```sh
-python tools/nfl2k5_modpack.py apply SOFTDRINK-2K28-v0.9.2k5patch --source "your disc.iso" --out "SOFTDRINK 2K28.iso"
+python tools/nfl2k5_modpack.py check SOFTDRINK-2K28-v0.10.2k5patch --image "your disc.iso"
+python tools/nfl2k5_modpack.py apply SOFTDRINK-2K28-v0.10.2k5patch --source "your disc.iso" --out "SOFTDRINK 2K28 v0.10.iso"
+python tools/nfl2k5_modpack.py extract SOFTDRINK-2K28-v0.10.2k5patch --out "SOFTDRINK files" --customize --sources-file SOFTDRINK-2K28-v0.10-editable-sources-optional.2k5sources
+python tools/nfl2k5_modpack.py build-sources --recipe "SOFTDRINK files/SOFTDRINK-build-recipe.json" --source "your disc.iso" --out "My version.iso"
 ```
+
+`check` changes nothing. `apply` installs the ready-made disc. `extract` writes the editable files into a new folder, and `build-sources` builds a disc from them.
 
 ## Versions
 
-- **v0.9**: fixes the bugs players reported after v0.8 (the same rookie name in almost every draft class, starters retiring in their prime, CPU clubs signing and cutting the same players all season, injured reserve players on no club, cornerbacks with tackles before week 1, League Leaders showing the wrong pass rushers, the Team Card on the original rosters, MyCareer freezing at a punt when you play only your snaps, the MyCareer camera on defense, the 2021 Rams showing STL, kickers taken early in drafts and more), and adds 2026 ratings, play calling and the generic announcer line for all 32 head coaches; a TEAM HISTORY screen on ESPN.com with the real 2002 to 2025 history of every club, records, all time leaders, awards and the Hall of Fame, box scores from the Schedule, and division, conference, home and road records on Team Standings; CPU quarterbacks that throw on time and check down, quicker deep and rollout throws, modern CPU clock management and man defenders that stop spinning on curls; L and R slide protection calls in the audible menu with a button legend, and the ball spot on the play-call screen; League Leaders that rank pressures and QB hits correctly with an Offensive Line tab and simulated seasons tuned for 17 games; the punt camera, weekly Player Progress views, 49 more real headshots, sideline kit fixes and startup screens that say what to change. See the [v0.9 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.9) for the full scope and limits.
+- **v0.10**: new full screen menus in 16:9, a new TV look in the game, a true 16:9 picture, trades with up to three players and three picks a side, Injured Reserve and Practice Squad pages, a new draft, the MyCareer Hub with First Person Football, the 2-Minute Drill, 2,368 players with their own 3D head, 700 uniforms from this season's photos, twelve stadium models of our own, new playbooks for all 32 teams and many fixes for crashes and freezes. Most of the big parts are in Full only. LITE has 628 uniforms and its own list. See the [full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81).
+
+- **v0.9**: fixes the bugs players reported after v0.8 (the same rookie name in almost every draft class, starters retiring in their prime, CPU teams signing and cutting the same players all season, injured reserve players on no team, cornerbacks with tackles before week 1, League Leaders showing the wrong pass rushers, the Team Card on the original rosters, MyCareer freezing at a punt when you play only your snaps, the MyCareer camera on defense, the 2021 Rams showing STL, kickers taken early in drafts and more), and adds 2026 ratings, play calling and the generic announcer line for all 32 head coaches; a TEAM HISTORY screen on ESPN.com with the real 2002 to 2025 history of every team, records, all time leaders, awards and the Hall of Fame, box scores from the Schedule, and division, conference, home and road records on Team Standings; CPU quarterbacks that throw on time and check down, quicker deep and rollout throws, modern CPU clock management and man defenders that stop spinning on curls; L and R slide protection calls in the audible menu with a button legend, and the ball spot on the play-call screen; League Leaders that rank pressures and QB hits correctly with an Offensive Line tab and simulated seasons tuned for 17 games; the punt camera, weekly Player Progress views, 49 more real headshots, sideline kit fixes and startup screens that say what to change. See the [v0.9 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.9) for the full scope and limits.
 
 - **v0.8**: a 4,096-player roster with 450-prospect draft classes every year, undrafted players at every position, retirement by age and a smarter 53-man cut with a preseason warning; MyCareer creates a player again; real season history, years pro and real official headshots for the created free agents; CPU defenses that call their real 2025 coordinators' fronts, coverages and blitzes, coverage-only defensive audibles and modern books in Situation mode; pass rush and pass blocking by the ratings, and new stats (pressures, QB hits, sacks allowed, targets); equal catch odds for human and CPU, CPU quarterbacks who read by their ratings, and star charge-ups for every star; a Super Bowl champion and MVP notice, a champions history page that starts with every real Super Bowl from XXXIX to LX, and modern award voting; realistic simulated rushing with running back injuries, NFL pass and run balance and simulated overtime under the 2025 rule; realistic draft prospects and headshots with real bust and steal rates; the real Super Bowl, network and team-season logos, rebuilt sideline uniforms for 63 kits, a tighter Broadcast camera and kicks shown from behind the kicker, and new-profile defaults of 7-minute quarters, 15-minute sim quarters and Chop Block on. See the [v0.8 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.8) for the full scope and limits.
 
-- **v0.7**: 533 real unsigned NFL players join free agency on a bigger roster, with CPU clubs restructuring contracts, keeping their stars and staying at 50 players; NFL-like aging and retirement by position, weekly progression, rookie stars, stars earned and lost over a career, and a working Player Progress screen; 3,569 new rookie faces that follow each prospect, rarer names and suffixes, a broadcast-paced draft and a very rare gray alien prospect; CPU clock management that kneels, calls timeouts and goes for it late, better third-down and short-yardage calls, and runners who stay in bounds; pass protection, kick coverage, the modern force-out rule, simulated games at NFL pace, higher Throw Power and a mid-game Choose Side that no longer crashes; scorebug, SportsCenter, stadium board, play clock, turf and crowd cutaway fixes, team-coloured sleeves, dreads and locs with hair over the top, real suffixes, corrected colleges and announcer names, and scanned faces for all 32 head coaches; the Crib cut down to a Trophy Room, and the 2006 Sarasota Seamen as a classic team. It fixes the reported Contracts and Free Agents freeze, MyCareer with a custom name, the Studio Build tab, trades through Week 9 and the two-minute warning. See the [v0.7 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.7) for the full scope and limits.
+- **v0.7**: 533 real unsigned NFL players join free agency on a bigger roster, with CPU teams restructuring contracts, keeping their stars and staying at 50 players; NFL-like aging and retirement by position, weekly progression, rookie stars, stars earned and lost over a career, and a working Player Progress screen; 3,569 new rookie faces that follow each prospect, rarer names and suffixes, a broadcast-paced draft and a very rare gray alien prospect; CPU clock management that kneels, calls timeouts and goes for it late, better third-down and short-yardage calls, and runners who stay in bounds; pass protection, kick coverage, the modern force-out rule, simulated games at NFL pace, higher Throw Power and a mid-game Choose Side that no longer crashes; scorebug, SportsCenter, stadium board, play clock, turf and crowd cutaway fixes, team-colored sleeves, dreads and locs with hair over the top, real suffixes, corrected colleges and announcer names, and scanned faces for all 32 head coaches; the Crib cut down to a Trophy Room, and the 2006 Sarasota Seamen as a classic team. It fixes the reported Contracts and Free Agents freeze, MyCareer with a custom name, the Studio Build tab, trades through Week 9 and the two-minute warning. See the [v0.7 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.7) for the full scope and limits.
 
 - **v0.6.1**: fixes the defensive play-call menu freeze, the MyCareer Fast Forward crash and the MyCareer depth chart freeze, and adds rebuilt playbooks with about 1.76 times the original game's plays per team book, accurate short throws and longer run blocking, 149 classic teams, new 25th Anniversary moments with 105 more face scans, the 2026 head coaches and officials, 2026 fans, and a rebuilt U.S. Bank Stadium exterior. See the [v0.6.1 release notes](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.6.1).
 
@@ -46,7 +78,7 @@ python tools/nfl2k5_modpack.py apply SOFTDRINK-2K28-v0.9.2k5patch --source "your
 - **v0.4**: normal and shotgun/spread personnel use the lead running back; SPECIAL PWRB has a separate order; 236 affected free agents use the native no-photo fallback instead of a repeated wrong portrait; and 135 modern stadium crowd variants have corrected spacing and billboard heights. MetLife is unchanged. The installed image matches the desktop test disc and retains its Anniversary and kickoff corrections. Load the disc roster and start a fresh franchise for the roster changes; existing saves retain their stored players and depth charts.
 
 - **v0.3**: fixes the release of both teams on onside kicks with dynamic kickoffs enabled; corrects portraits, reviewed skin tones and star icons in the 25 added Anniversary moments; corrects the starting situations for the Tyree, Holmes and Butler moments; and includes the frozen 2 October 2026 roster update described below.
-- **v0.2**: lowers the flight of deep balls while leaving throws up to 40 yards unchanged; removes the blocks of colour behind end-zone lettering at Chicago, Kansas City, Washington and Cleveland; and makes the ESPN scorebar's timeout marks dim as each team uses its timeouts.
+- **v0.2**: lowers the flight of deep balls while leaving throws up to 40 yards unchanged; removes the blocks of color behind end-zone lettering at Chicago, Kansas City, Washington and Cleveland; and makes the ESPN scorebar's timeout marks dim as each team uses its timeouts.
 - **v0.1**: the first release.
 
 The roster snapshot included in v0.3 moves J.J. McCarthy from Minnesota to the Giants and places Claudin Cherelus, Odell Beckham and KhaDarel Hodge in free agency, alongside depth-chart adjustments. This describes the supplied snapshot dated 2 October, rather than a live roster feed.
@@ -55,17 +87,17 @@ Anniversary content retains the earlier portrait and star corrections. Some peri
 
 ## Testing and limits
 
-v0.9 was built by the Studio from the release recipe (the v0.8 recipe on the beta-80 Studio). Installing the pack with the public installer reproduces the release disc byte for byte (checked on Linux, and under Wine with the Windows Setup's own Python). Most of the v0.9 changes were checked by tests and by running the game's own code outside the emulator, not by playing the disc, and nobody played a full season on it before release. The v0.9 release notes say for each change how it was checked and list the known issues.
+Nobody has played the finished v0.10 disc from start to finish with a controller yet. It was checked in the xemu emulator, in games the computer played against itself, and by running the game's own code outside the game. The [full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) say what was seen in the running game and list the known issues.
 
-Earlier limits that still apply: a club at 53 active players with a full 12-man practice squad still cannot make a 1-for-1 trade; 26 players with braids still have no hair over the top with the helmet off; the big roster header font drops the space before a suffix, so Deebo Samuel Sr. reads SAMUELSR; the Raiders down-and-distance tab is silver and the weakest of the 32; formation names are cut off in 345 of 1,108 offense play-call headers. Existing franchises keep their own ratings, colleges, announcer names, suffixes, gear and refresh-player looks, so those need a new franchise. Saves made with the 16 reserves option (724,140 bytes) do not load on the bigger-roster disc. The Crib keeps only its Trophy Room.
+## Report a problem
 
-If installation or boot fails, keep the Studio's error message and report your Studio version, pack version, xemu version, memory setting and BIOS, and where it stops, in the project's **#2k5-bugs** Discord channel.
+Open **Help, Check my SOFTDRINK disc…** in the Studio, choose the disc you played and press **Copy report**. Add your edition, emulator and graphics card, the teams, the week and what you pressed last. If it depends on a save, attach the save with all its files. For a disc you built yourself, add **Copy Build summary**.
 
-## What is in the pack
+[Game bug reports](https://github.com/cruuz/softdrink-2k28/issues) · [Questions and answers](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md) · [Discord](https://discord.gg/FkNSKRAKch)
 
-The patch contains mod content and installation instructions. The installer reads unchanged game data from your own disc and refuses modified or incompatible source files. The download is not a playable game image on its own. It also includes the authoring sources and recipe for customization in the Studio.
+## What is in the files
 
-## Notes
+The patch contains the changes of the mod. The installer reads the unchanged game data from your own disc. The download is not a game you can play by itself. The editable files are a separate, optional download.
 
 This is an unofficial fan project, not affiliated with or endorsed by the NFL, the NFLPA, ESPN, 2K or any team. Team, league and broadcast names and marks belong to their owners.
 
