@@ -1,4 +1,4 @@
-SOFTDRINK 2K28 v0.10: START HERE
+SOFTDRINK 2K28 v0.10.1: START HERE
 
 Prepared by Claude on Noah's behalf.
 
@@ -21,16 +21,16 @@ WHAT YOU NEED
    A raw (redump) dump or a rebuilt (repacked) image is fine. A disc someone already modded is refused. If the Studio says so,
    start again from a clean dump. If your dump is an extracted ("HDD ready") game folder, turn it into an xiso first (for example
    with extract-xiso). Pick the image file itself, not a shortcut or symbolic link to it.
-2. 2K5 Mod Studio beta 81 (free). Open Assets on this page and download the file for your computer:
-   https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81
-   Windows: run 2K5-Mod-Studio-1.0.0rc116-Setup.exe. It brings everything it needs.
+2. 2K5 Mod Studio beta 81.1 (free). Open Assets on this page and download the file for your computer:
+   https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1
+   Windows: run 2K5-Mod-Studio-1.0.0rc117-Setup.exe. It brings everything it needs.
    macOS: install Python 3.11, 3.12 or 3.13 from python.org first. Then extract the archive and double-click
    2K5-Mod-Studio.command (the first time, right-click it and choose Open).
    Linux and Steam Deck (Desktop Mode): Python 3.11, 3.12 or 3.13 must be installed. Extract the archive, open a terminal in the
    folder, run ./2K5-Mod-Studio.sh --setup once, then ./2K5-Mod-Studio.sh each time.
    The first start on macOS and Linux needs the internet.
 3. The game patch. The Studio downloads it for you: about 2 GB for Full, about 1.5 GB for LITE. If you would rather download it
-   yourself, it is here: https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10
+   yourself, it is here: https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10.1
 4. xemu, the Xbox emulator, from https://xemu.app. It needs its own BIOS files, which this project does not supply:
    https://xemu.app/docs/required-files/
 5. At least 10 GB of free space on the drive where the new disc goes, plus 2 GB for the download. The finished disc is about
@@ -39,7 +39,8 @@ WHAT YOU NEED
 INSTALL
 1. Open 2K5 Mod Studio.
 2. On Home press "Install SOFTDRINK 2K28" and choose your untouched NFL 2K5 disc image.
-3. Leave Full selected or choose LITE. The page shows where the new disc goes. "Change..." picks another place.
+3. Leave Full selected or choose LITE. For the Redskins, tick "Keep Washington Redskins". The page shows where the new disc
+   goes. "Change..." picks another place.
 4. Press "Download and install". If the connection breaks, press the button again and it goes on where it stopped.
 5. Wait for "Your disc is ready". Your original image is never changed.
 Did you download the .2k5patch file yourself? Press "I already have the SOFTDRINK download" and choose it as it is. Do not unzip it.
@@ -53,9 +54,9 @@ PLAY IT IN XEMU
 4. If the screen stays black after a reset, close xemu and start it again. The original game does this too.
 
 START A NEW FRANCHISE
-The new players are already on the disc: rosters, depth charts and injuries of December 26, 2026 in Full, rosters of December 24,
-2026 in LITE. Start a new franchise. Rosters, injuries, faces, hair, gear and league history are set up when a franchise begins. Only
-if you loaded a saved roster in the game, choose Features, Roster Manager, Reset Roster first.
+The new players are already on the disc: rosters, depth charts and injuries of December 31, 2026 in Full, rosters and depth charts of
+December 31, 2026 and no injuries in LITE. Start a new franchise. Rosters, injuries, faces, hair, gear and league history are set up
+when a franchise begins. Only if you loaded a saved roster in the game, choose Features, Roster Manager, Reset Roster first.
 If you see 2004 rosters, check that xemu loaded the new image and that you started a new franchise.
 The Crib keeps only its Trophy Room.
 
@@ -80,8 +81,8 @@ or equipment. Saves made with the 16 reserves option (724,140 bytes) do not load
 move them.
 
 UPDATING A V0.9 DISC
-The Build tab can update a copy of a released v0.9 disc. That works in xemu only and brings only a part of v0.10. The old rosters,
-art, menus and the older 16:9 picture stay. For everything new, install v0.10 from your original disc.
+The Build tab can update a copy of a released v0.9 disc. That works in xemu only and brings only a part of v0.10.1. The old rosters,
+art, menus and the older 16:9 picture stay. For everything new, install v0.10.1 from your original disc.
 
 MAKE YOUR OWN VERSION
 1. Choose your untouched original disc image in the Studio.
@@ -135,6 +136,6 @@ Build: press "Copy Build summary" on the Build tab and paste it with the first e
 Game bug reports: https://github.com/cruuz/softdrink-2k28/issues
 Studio bug reports: https://github.com/cruuz/2k-football-mod-tools/issues
 Discord for help and bug reports: https://discord.gg/FkNSKRAKch
-Everything new and all known issues: https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81
-Longer guide: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/START_HERE.md
-Questions and answers: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md
+Everything new and all known issues: https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1
+Longer guide: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/START_HERE.md
+Questions and answers: https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/mod_editor/2k5_mod_studio_faq.md

@@ -2,25 +2,25 @@
 
 SOFTDRINK 2K28 turns your own copy of ESPN NFL 2K5 (USA, original Xbox) into a 2026 season disc: teams, rosters, uniforms, faces and coaches, modern stadiums and today's TV look. It is a free, unofficial fan mod. You install it with the free [2K5 Mod Studio](https://github.com/cruuz/2k-football-mod-tools).
 
-The current version is **v0.10**. It goes with **2K5 Mod Studio beta 81 (1.0 RC116)**.
+The current version is **v0.10.1**. It goes with **2K5 Mod Studio beta 81.1 (1.0 RC117)**.
 
-[Download the Studio](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) · [Full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) · [Game files of v0.10](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10) · [Start here, step by step](START_HERE.txt)
+[Download the Studio](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1) · [Full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1) · [Game files of v0.10.1](https://github.com/cruuz/softdrink-2k28/releases/tag/v0.10.1) · [Start here, step by step](START_HERE.txt)
 
 ## Full or LITE
 
 | Edition | File | Made for |
 | --- | --- | --- |
-| **Full (128 MB, recommended)** | `SOFTDRINK-2K28-v0.10.2k5patch` | xemu with **System Memory at 128 MiB** and the **Complex 4627** BIOS as Flash ROM. It also starts in xbased with Console memory set to 128 MB (debug kit). |
-| **LITE (64 MB)** | `SOFTDRINK-2K28-v0.10-LITE-64MB.2k5patch` | Machines with the original 64 MB of memory: xbased at 64 MB, an original Xbox or an Android emulator. We have not tested it on a real Xbox or on Android. |
+| **Full (128 MB, recommended)** | `SOFTDRINK-2K28-v0.10.1.2k5patch` (Redskins: `SOFTDRINK-2K28-Redskins-v0.10.1.2k5patch`) | xemu with **System Memory at 128 MiB** and the **Complex 4627** BIOS as Flash ROM. It also starts in xbased with Console memory set to 128 MB (debug kit). |
+| **LITE (64 MB)** | `SOFTDRINK-2K28-v0.10.1-LITE-64MB.2k5patch` (Redskins: `SOFTDRINK-2K28-Redskins-v0.10.1-LITE-64MB.2k5patch`) | Machines with the original 64 MB of memory: xbased at 64 MB, an original Xbox or an Android emulator. We have not tested it on a real Xbox or on Android. |
 
-Full is the complete game, with the rosters, depth charts and injuries of December 26, 2026. LITE has this season's teams in the original roster size, with the rosters of December 24, 2026 and no injuries. It leaves out what needs more memory, among it the new menus, MyCareer, the new 3D faces and the 2-Minute Drill. [What LITE leaves out](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md#what-is-the-difference-between-full-and-lite)
+Full is the complete game, with the rosters, depth charts and injuries of December 31, 2026. LITE has this season's teams in the original roster size, with the rosters and depth charts of December 31, 2026 and no injuries. It leaves out what needs more memory, among it the new menus, MyCareer, the new 3D faces and the 2-Minute Drill. [What LITE leaves out](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/mod_editor/2k5_mod_studio_faq.md#what-is-the-difference-between-full-and-lite)
 
 LITE replaces the 64 MB pack of v0.9.
 
 ## What you need
 
 - Your own unmodified ESPN NFL 2K5 USA disc image for the original Xbox, dumped from a disc you own, as one image file (`.iso` or `.xiso`). A raw (redump) dump or a rebuilt (repacked) image is fine. A disc someone already modded is refused. An extracted game folder is not an image file: turn it into an xiso first. Your image is never changed.
-- [2K5 Mod Studio beta 81](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) for Windows, Linux, Steam Deck or macOS. The Studio downloads the game patch for you.
+- [2K5 Mod Studio beta 81.1](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1) for Windows, Linux, Steam Deck or macOS. The Studio downloads the game patch for you.
 - At least 10 GB of free space for the disc and 2 GB for the download. The finished disc is about 7.3 GB for Full and 6.1 GB for LITE.
 - An emulator such as [xemu](https://xemu.app). It needs its own BIOS files, which this project does not supply. [xemu's required files](https://xemu.app/docs/required-files/)
 
@@ -28,21 +28,21 @@ LITE replaces the 64 MB pack of v0.9.
 
 1. Install and open 2K5 Mod Studio.
 2. On **Home** press **Install SOFTDRINK 2K28** and choose your untouched disc image. Use the original image for every update, not an older SOFTDRINK disc.
-3. Leave **Full** selected or choose **LITE**, then press **Download and install**. If the connection breaks, press the button again and it goes on where it stopped.
+3. Leave **Full** selected or choose **LITE**. For the Redskins, tick **Keep Washington Redskins**. Then press **Download and install**. If the connection breaks, press the button again and it goes on where it stopped.
 4. Wait for **Your disc is ready**.
 5. In xemu open **Machine, Settings, System**. For Full set System Memory to **128 MiB** and Flash ROM to **Complex 4627**. For LITE use **64 MiB**. Close xemu completely and open it again after a change. Then choose **Machine, Load Disc** and pick the new image.
 6. In the game, start a new franchise. The new players are already on the disc.
 
 Did you download the `.2k5patch` file yourself? Press **I already have the SOFTDRINK download** on **Home** and choose it as it is. Do not unzip it.
 
-More help: [install guide](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/install_softdrink_2k28.md) and [recommended xemu settings](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/recommended_xemu_settings.md).
+More help: [install guide](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/mod_editor/install_softdrink_2k28.md) and [recommended xemu settings](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/mod_editor/recommended_xemu_settings.md).
 
 ## Before you play
 
 - Start a new franchise. A franchise from an older version will not have everything and may not work correctly. If you still want to load one, copy the save first and turn **Auto Save** off before you play or simulate.
 - If you have played an older version, your saved settings win over the new defaults. [START_HERE.txt](START_HERE.txt) says how to get the new ones.
 - A franchise saved on the Full edition shows as **Damaged** in LITE. Don't delete it. It still loads on the Full edition.
-- The Build tab can update a copy of a v0.9 disc, for xemu only and only in part. For everything new, install v0.10 from your original disc.
+- The Build tab can update a copy of a v0.9 disc, for xemu only and only in part. For everything new, install v0.10.1 from your original disc.
 
 ## Make your own version
 
@@ -51,15 +51,17 @@ Press **Customize** on **Home**, then **SOFTDRINK 2K28 (recommended)** under **S
 The same from a source checkout of [2k-football-mod-tools](https://github.com/cruuz/2k-football-mod-tools), with your own file names:
 
 ```sh
-python tools/nfl2k5_modpack.py check SOFTDRINK-2K28-v0.10.2k5patch --image "your disc.iso"
-python tools/nfl2k5_modpack.py apply SOFTDRINK-2K28-v0.10.2k5patch --source "your disc.iso" --out "SOFTDRINK 2K28 v0.10.iso"
-python tools/nfl2k5_modpack.py extract SOFTDRINK-2K28-v0.10.2k5patch --out "SOFTDRINK files" --customize --sources-file SOFTDRINK-2K28-v0.10-editable-sources-optional.2k5sources
+python tools/nfl2k5_modpack.py check SOFTDRINK-2K28-v0.10.1.2k5patch --image "your disc.iso"
+python tools/nfl2k5_modpack.py apply SOFTDRINK-2K28-v0.10.1.2k5patch --source "your disc.iso" --out "SOFTDRINK 2K28 v0.10.1.iso"
+python tools/nfl2k5_modpack.py extract SOFTDRINK-2K28-v0.10.1.2k5patch --out "SOFTDRINK files" --customize --sources-file SOFTDRINK-2K28-Sources-v0.10.1-editable-optional.2k5sources
 python tools/nfl2k5_modpack.py build-sources --recipe "SOFTDRINK files/SOFTDRINK-build-recipe.json" --source "your disc.iso" --out "My version.iso"
 ```
 
 `check` changes nothing. `apply` installs the ready-made disc. `extract` writes the editable files into a new folder, and `build-sources` builds a disc from them.
 
 ## Versions
+
+- **v0.10.1**: a hotfix of v0.10 with the rosters, depth charts and injuries of December 31, 2026 (LITE without injuries), fairer ratings for receivers, running backs, tight ends and every regular starter, challenges and replay reviews that no longer give the points to the wrong team, signing after a release, the coin toss notice, the SportsCenter TRADES card, the sprint ring, GameCast Jump In, and a Redskins version of Full and LITE.
 
 - **v0.10**: new full screen menus in 16:9, a new TV look in the game, a true 16:9 picture, trades with up to three players and three picks a side, Injured Reserve and Practice Squad pages, a new draft, the MyCareer Hub with First Person Football, the 2-Minute Drill, 2,368 players with their own 3D head, 700 uniforms from this season's photos, twelve stadium models of our own, new playbooks for all 32 teams and many fixes for crashes and freezes. Most of the big parts are in Full only. LITE has 628 uniforms and its own list. See the [full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81).
 
@@ -87,13 +89,13 @@ Anniversary content retains the earlier portrait and star corrections. Some peri
 
 ## Testing and limits
 
-Nobody has played the finished v0.10 disc from start to finish with a controller yet. It was checked in the xemu emulator, in games the computer played against itself, and by running the game's own code outside the game. The [full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81) say what was seen in the running game and list the known issues.
+Nobody has played the finished v0.10.1 disc from start to finish with a controller yet. It was checked in the xemu emulator, in games the computer played against itself, and by running the game's own code outside the game. The [full release notes](https://github.com/cruuz/2k-football-mod-tools/releases/tag/beta-81.1) say what was seen in the running game and list the known issues.
 
 ## Report a problem
 
 Open **Help, Check my SOFTDRINK disc…** in the Studio, choose the disc you played and press **Copy report**. Add your edition, emulator and graphics card, the teams, the week and what you pressed last. If it depends on a save, attach the save with all its files. For a disc you built yourself, add **Copy Build summary**.
 
-[Game bug reports](https://github.com/cruuz/softdrink-2k28/issues) · [Questions and answers](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81/docs/mod_editor/2k5_mod_studio_faq.md) · [Discord](https://discord.gg/FkNSKRAKch)
+[Game bug reports](https://github.com/cruuz/softdrink-2k28/issues) · [Questions and answers](https://github.com/cruuz/2k-football-mod-tools/blob/beta-81.1/docs/mod_editor/2k5_mod_studio_faq.md) · [Discord](https://discord.gg/FkNSKRAKch)
 
 ## What is in the files
 
